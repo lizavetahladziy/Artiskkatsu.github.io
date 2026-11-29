@@ -131,26 +131,25 @@ em {
 .brand {
   display:flex;
   align-items:center;
-  gap:17px;
+  gap:13px;
   margin-right:auto
 }
 
-.monogram {
-  font-family:Georgia,serif;
-  font-style:italic;
-  font-size:48px;
-  letter-spacing:-7px;
-  line-height:1;
-  width:54px
+.brand-mark {
+  flex:none;
+  width:48px;
+  height:48px
 }
 
 .brand-name {
-  line-height:1.15;
-  letter-spacing:-.2px
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(21px,1.65vw,24px);
+  line-height:1.02;
+  letter-spacing:-.035em
 }
 
-.brand-dot {
-  color:var(--purple)
+.brand-name em {
+  display:block
 }
 
 .navigation {
@@ -1382,9 +1381,9 @@ dialog::backdrop {
     gap:10px
   }
 
-  .monogram {
-    font-size:39px;
-    width:45px
+  .brand-mark {
+    width:42px;
+    height:42px
   }
 
   .navigation {
