@@ -4,7 +4,6 @@ const copy = {
   pl: {
     skip: 'Przejdź do projektów', navWork: 'Projekty', navAbout: 'O mnie', navContact: 'Kontakt', navLabel: 'Menu główne',
     heroLineOne: 'Dobry design.', heroLineTwo: 'Własny charakter.',
-    heroRole: 'Projektantka graficzna i digitalowa',
     heroText: 'Projektuję identyfikacje wizualne, strony i materiały do mediów społecznościowych. Montuję też krótkie filmy.',
     availability: 'Polska · Pełny etat · Zdalnie lub hybrydowo',
     viewWork: 'Zobacz projekty', projectPreviews: 'Podgląd prac',
@@ -36,7 +35,6 @@ const copy = {
   en: {
     skip: 'Skip to projects', navWork: 'Work', navAbout: 'About', navContact: 'Contact', navLabel: 'Main navigation',
     heroLineOne: 'Good design.', heroLineTwo: 'A little character.',
-    heroRole: 'Graphic & digital designer',
     heroText: 'I design brand identities, websites and social media graphics. I also edit short-form video.',
     availability: 'Based in Poland · Available full-time · Remote or hybrid',
     viewWork: 'Explore my work', projectPreviews: 'Project previews',

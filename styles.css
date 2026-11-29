@@ -195,25 +195,8 @@ em {
 .hero-topline {
   border-top:1px solid var(--line);
   padding-top:24px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:8px 24px;
+  text-align:right;
   letter-spacing:.08em
-}
-
-.hero-topline>span:first-child {
-  display:flex;
-  align-items:center;
-  gap:10px
-}
-
-.status-dot {
-  width:7px;
-  height:7px;
-  border-radius:50%;
-  background:var(--purple)
 }
 
 .hero-main {
@@ -926,22 +909,6 @@ h1 em {
   color:var(--purple)
 }
 
-.contact-arrow {
-  display:inline-flex;
-  margin-left:65px;
-  font-family:Arial,sans-serif;
-  font-size:.85em;
-  font-style:normal;
-  width:1.45em;
-  height:1.45em;
-  border-radius:50%;
-  background:var(--lime);
-  align-items:center;
-  justify-content:center;
-  vertical-align:bottom;
-  transform:translateY(-8px)
-}
-
 .contact-bottom {
   margin-top:45px;
   display:flex;
@@ -955,10 +922,6 @@ h1 em {
   font-size:var(--type-action);
   line-height:1.55;
   color:var(--muted)
-}
-
-.contact-arrow .arrow-icon {
-  font-size:.61em
 }
 
 .email-link {
@@ -1473,12 +1436,6 @@ dialog::backdrop {
   .contact-section h2 {
     font-size:clamp(55px,11.5vw,72px);
     margin-top:25px
-  }
-
-  .contact-arrow {
-    margin-left:22px;
-    font-size:.65em;
-    transform:translateY(-3px)
   }
 
   .contact-bottom {
