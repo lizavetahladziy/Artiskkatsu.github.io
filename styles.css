@@ -1,6 +1,6 @@
 @font-face {
-  font-family:Nunito;
-  src:url('assets/fonts/nunito-latin-600.woff2') format('woff2');
+  font-family:'DM Sans';
+  src:url('assets/fonts/dm-sans-latin-600.woff2') format('woff2');
   font-style:normal;
   font-weight:600;
   font-display:swap
@@ -139,26 +139,23 @@ em {
 .brand {
   display:flex;
   align-items:center;
-  gap:13px;
+  gap:10px;
   margin-right:auto
 }
 
 .brand-mark {
   flex:none;
-  width:48px;
-  height:48px
+  width:40px;
+  height:40px
 }
 
 .brand-name {
-  font-family:Nunito,'Trebuchet MS',sans-serif;
-  font-size:clamp(21px,1.65vw,24px);
+  font-family:'DM Sans','Segoe UI',sans-serif;
+  font-size:clamp(20px,1.58vw,24px);
   font-weight:600;
-  line-height:1.03;
-  letter-spacing:-.02em
-}
-
-.brand-name>span {
-  display:block
+  line-height:1.2;
+  letter-spacing:-.03em;
+  white-space:nowrap
 }
 
 .navigation {
@@ -1387,12 +1384,12 @@ dialog::backdrop {
   }
 
   .brand {
-    gap:10px
+    gap:7px
   }
 
   .brand-mark {
-    width:42px;
-    height:42px
+    width:33px;
+    height:33px
   }
 
   .navigation {
