@@ -4,11 +4,15 @@ const copy = {
   pl: {
     skip: 'Przejdź do projektów', navWork: 'Projekty', navAbout: 'O mnie', navContact: 'Kontakt', navLabel: 'Menu główne',
     heroLineOne: 'Dobry design.', heroLineTwo: 'Własny charakter.',
-    heroText: 'Łączę wyrazisty obraz z przemyślaną strukturą. Projektuję strony, identyfikacje i rzeczy, którym warto przyjrzeć się bliżej.',
-    viewWork: 'Zobacz moje prace', projectPreviews: 'Podgląd prac', heroCaption: 'Mały wgląd w mój świat.', heroFooter: 'Pomysł. Forma. Charakter.',
-    workEyebrow: 'Portfolio', workTitle: 'Wybrane', workTitleItalic: 'prace.',
-    workIntro: 'Różne media. Ten sam głód dobrych pomysłów. Koncepcje, eksperymenty i projekty wizualne.',
-    archiveEnd: 'Zawsze jest miejsce na kolejny dobry pomysł.', startProject: 'Może Twój?',
+    heroRole: 'Projektantka graficzna i digitalowa',
+    heroText: 'Projektuję identyfikacje wizualne, strony i materiały do mediów społecznościowych. Montuję też krótkie filmy.',
+    availability: 'Polska · Pełny etat · Zdalnie lub hybrydowo',
+    viewWork: 'Zobacz projekty', projectPreviews: 'Podgląd prac',
+    workTitle: 'Wybrane', workTitleItalic: 'prace.', workIndexLabel: 'Obszary projektowe',
+    brandWork: 'Grafika i identyfikacja wizualna', brandSummary: 'Logo, typografia, opakowania i publikacje',
+    webWork: 'UI/UX i projektowanie stron', webSummary: 'Strony, e-commerce i interfejsy',
+    marketingWork: 'Grafika marketingowa i content', marketingSummary: 'Social media, prezentacje i montaż wideo',
+    caseRole: 'Mój wkład', caseOutput: 'Materiały',
     aboutEyebrow: 'Kilka słów o mnie', aboutTitle: 'Estetyka z', aboutItalic: 'intencją.',
     catHint: 'Stuknij, by zmienić pozę Mei Mei.',
     catHoverHint: 'Najedź, by się pobawić. Kliknij, by zmienić pozę Mei Mei.',
@@ -20,30 +24,27 @@ const copy = {
       nap: 'Mei Mei drzemie z zamkniętymi oczami.'
     },
     aboutLead: 'Lubię, kiedy rzeczy dobrze wyglądają. Jeszcze bardziej — kiedy mają sens.',
-    aboutText: 'Pracuję nad projektami wizualnymi, które łączą estetykę z porządkiem. Interesuje mnie design, który nie potrzebuje nadmiaru efektów, żeby wyglądać pewnie.',
-    skillWebTitle: 'UX/UI i projektowanie stron',
-    skillWeb: 'Układy stron, ekrany logowania i makiety interfejsów w Figmie. Czytelna hierarchia i użyteczność.',
-    skillIdentityTitle: 'Identyfikacja wizualna',
-    skillIdentity: 'Projekty logo, materiały i makiety marki, palety kolorów i typografia.',
-    skillMediaTitle: 'Grafika i montaż wideo',
-    skillMedia: 'Grafiki promocyjne i do mediów społecznościowych oraz krótkie filmy na Reels i TikToka.',
-    toolkit: 'Mój warsztat', viewCv: 'Zajrzyj do mojego CV',
+    aboutText: 'Mam doświadczenie w projektowaniu dla marek sportowych oraz w tworzeniu materiałów promocyjnych i montażu wideo dla ForestRock. Studiuję grafikę na Polsko-Japońskiej Akademii Technik Komputerowych.',
+    toolkit: 'Mój warsztat', viewCv: 'Zobacz CV',
     contactEyebrow: 'Kontakt', contactTitle: 'Zróbmy coś', contactItalic: 'dobrego.',
-    contactText: 'Masz pomysł, pytanie albo po prostu chcesz się przywitać? Napisz do mnie.',
+    contactText: 'Szukam pełnoetatowej pracy w zespole projektowym lub marketingowym. Jestem też otwarta na współpracę projektową.',
     backTop: 'Do góry', footerNote: 'Z pomysłem. I charakterem.', close: 'Zamknij', openSite: 'Otwórz stronę',
-    moreWork: 'Jeszcze trochę inspiracji?', next: 'Następny projekt', zoom: 'Powiększ obraz', openProject: 'Otwórz projekt',
-    imagePreview: 'Podgląd obrazu', filterLabel: 'Kategorie projektów', countLabel: 'projektów',
-    description: 'Lizaveta Hladziy — portfolio projektantki wizualnej. Web design, identyfikacja wizualna, editorial i opakowania.',
-    categories: { all: 'Wszystko', web: 'Web design', identity: 'Identyfikacje', editorial: 'Editorial', presentation: 'Prezentacje', packaging: 'Opakowania', edits: 'Wideo' }
+    next: 'Następny projekt', zoom: 'Powiększ obraz', openProject: 'Otwórz projekt',
+    imagePreview: 'Podgląd obrazu',
+    description: 'Lizaveta Hladziy — projektantka graficzna i digitalowa. Identyfikacja wizualna, UX/UI, grafika do mediów społecznościowych i montaż wideo.'
   },
   en: {
     skip: 'Skip to projects', navWork: 'Work', navAbout: 'About', navContact: 'Contact', navLabel: 'Main navigation',
     heroLineOne: 'Good design.', heroLineTwo: 'A little character.',
-    heroText: 'I bring bold visuals and thoughtful structure together. Designing websites, identities and things worth a closer look.',
-    viewWork: 'Explore my work', projectPreviews: 'Project previews', heroCaption: 'A little glimpse into my world.', heroFooter: 'Idea. Form. Character.',
-    workEyebrow: 'Portfolio', workTitle: 'Selected', workTitleItalic: 'work.',
-    workIntro: 'Different media. The same appetite for good ideas. Concepts, experiments and visual projects.',
-    archiveEnd: 'There’s always room for another good idea.', startProject: 'Maybe yours?',
+    heroRole: 'Graphic & digital designer',
+    heroText: 'I design brand identities, websites and social media graphics. I also edit short-form video.',
+    availability: 'Based in Poland · Available full-time · Remote or hybrid',
+    viewWork: 'Explore my work', projectPreviews: 'Project previews',
+    workTitle: 'Selected', workTitleItalic: 'work.', workIndexLabel: 'Design disciplines',
+    brandWork: 'Graphic & Brand Design', brandSummary: 'Logos, typography, packaging and editorial',
+    webWork: 'UI/UX & Web Design', webSummary: 'Websites, e-commerce and interface design',
+    marketingWork: 'Marketing & Content Design', marketingSummary: 'Social graphics, presentations and video editing',
+    caseRole: 'My contribution', caseOutput: 'Deliverables',
     aboutEyebrow: 'A little about me', aboutTitle: 'Aesthetics with', aboutItalic: 'intention.',
     catHint: 'Tap to change Mei Mei’s pose.',
     catHoverHint: 'Hover to play. Click to change Mei Mei’s pose.',
@@ -55,29 +56,42 @@ const copy = {
       nap: 'Mei Mei naps with her eyes closed.'
     },
     aboutLead: 'I like things that look good. Even more so when they make sense.',
-    aboutText: 'I work on visual projects that combine aesthetics with order. I am interested in design that does not need excessive effects to feel confident.',
-    skillWebTitle: 'UX/UI & web design',
-    skillWeb: 'Website layouts, sign-in screens and UI mockups in Figma, with attention to visual hierarchy and usability.',
-    skillIdentityTitle: 'Brand identity',
-    skillIdentity: 'Logo concepts, brand assets and mockups, color palettes and typography.',
-    skillMediaTitle: 'Graphic design & video editing',
-    skillMedia: 'Promotional graphics, social media visuals and short-form video editing for Reels and TikTok.',
-    toolkit: 'My toolkit', viewCv: 'Take a look at my CV',
+    aboutText: 'My experience includes visual identity work for sports brands and promotional graphics and video editing for ForestRock. I study graphic design at the Polish-Japanese Academy of Information Technology.',
+    toolkit: 'My toolkit', viewCv: 'View CV',
     contactEyebrow: 'Get in touch', contactTitle: 'Let’s make', contactItalic: 'something good.',
-    contactText: 'Have an idea, a question, or just want to say hello? I’d love to hear from you.',
+    contactText: 'I’m looking for a full-time role on a design or marketing team. I’m also open to project work.',
     backTop: 'Back to top', footerNote: 'Made with thought. And character.', close: 'Close', openSite: 'Open website',
-    moreWork: 'A little more inspiration?', next: 'Next project', zoom: 'Enlarge image', openProject: 'Open project',
-    imagePreview: 'Image preview', filterLabel: 'Project categories', countLabel: 'projects',
-    description: 'Lizaveta Hladziy — visual designer portfolio. Web design, visual identity, editorial and packaging.',
-    categories: { all: 'All work', web: 'Web design', identity: 'Identity', editorial: 'Editorial', presentation: 'Presentations', packaging: 'Packaging', edits: 'Video' }
+    next: 'Next project', zoom: 'Enlarge image', openProject: 'Open project',
+    imagePreview: 'Image preview',
+    description: 'Lizaveta Hladziy — graphic and digital designer. Brand identity, UI/UX, social media graphics and video editing.'
   }
 };
 
-const categoryOrder = ['all', 'web', 'identity', 'editorial', 'presentation', 'packaging', 'edits'];
-const displayOrder = ['13', '11', '06', '04', '02', '10', '07', '01', '08', '12', '03', '09'];
-const projects = displayOrder.map(number => projectData.find(project => project.number === number));
-const grid = document.getElementById('project-grid');
-const filters = document.getElementById('filters');
+const projectsByNumber = new Map(projectData.map(project => [project.number, project]));
+const workGroups = [
+  {
+    id: 'graphic-brand-design', title: 'brandWork',
+    cases: [['11', 'missing-objects'], ['06', 'coffee-packaging'], ['08', 'logos'], ['07', 'magazine']]
+  },
+  {
+    id: 'ui-ux-web-design', title: 'webWork',
+    cases: [['13', 'flore-studio'], ['04', 'purr-home'], ['02', 'chota'], ['01', 'web-store']]
+  },
+  {
+    id: 'marketing-content-design', title: 'marketingWork',
+    cases: [['10', 'forestrock-ig'], ['09', 'forestrock-video'], ['12', 'the-cube'], ['03', 'blog']]
+  }
+];
+const casesByNumber = new Map();
+const casesByHash = new Map();
+for (const group of workGroups) {
+  group.projects = group.cases.map(([number, slug]) => {
+    const project = { ...projectsByNumber.get(number), group, hash: `#case-${slug}` };
+    casesByNumber.set(number, project);
+    casesByHash.set(project.hash, project);
+    return project;
+  });
+}
 const projectDialog = document.getElementById('project-dialog');
 const imageDialog = document.getElementById('image-dialog');
 const gallery = document.getElementById('project-gallery');
@@ -91,12 +105,14 @@ const catPoses = ['peek', 'wave', 'hop', 'nap'];
 let catPoseIndex = 0;
 let catReactionTimeout;
 let language = 'pl';
-let category = 'all';
 let selectedProject = null;
+let returnHash = '';
 try { if (localStorage.getItem('portfolio-language') === 'en') language = 'en'; } catch { /* Storage may be disabled. */ }
 
+const initialLanguage = new URLSearchParams(location.search).get('lang');
+if (Object.hasOwn(copy, initialLanguage)) language = initialLanguage;
+
 function localize(value) { return typeof value === 'string' ? value : value[language]; }
-function visibleProjects() { return projects.filter(project => category === 'all' || project.category === category); }
 function makeElement(tag, className, text) {
   const element = document.createElement(tag);
   if (className) element.className = className;
@@ -119,88 +135,80 @@ function updateLanguage() {
   document.querySelectorAll('[data-i18n]').forEach(element => { element.textContent = copy[language][element.dataset.i18n]; });
   document.querySelectorAll('[data-lang]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.lang === language)));
   document.querySelectorAll('.art-piece').forEach(button => {
-    const project = projects.find(item => item.number === button.dataset.project);
+    const project = casesByNumber.get(button.dataset.project);
     button.setAttribute('aria-label', `${localize(project.short)} — ${copy[language].openProject}`);
   });
   document.querySelector('.navigation').setAttribute('aria-label', copy[language].navLabel);
-  filters.setAttribute('aria-label', copy[language].filterLabel);
+  document.querySelector('.work-index').setAttribute('aria-label', copy[language].workIndexLabel);
   imageDialog.setAttribute('aria-label', copy[language].imagePreview);
   catComputer.setAttribute('aria-label', copy[language].nextCatPose);
   catAnnouncement.textContent = copy[language].catPoses[catPoses[catPoseIndex]];
   updateCatHint();
-  renderFilters();
-  renderGrid();
+  renderGroups();
 }
-function renderFilters() {
-  filters.replaceChildren();
-  categoryOrder.forEach(key => {
-    const button = makeElement('button', '', copy[language].categories[key]);
-    button.type = 'button';
-    button.dataset.category = key;
-    button.setAttribute('aria-pressed', String(category === key));
-    button.addEventListener('click', () => {
-      category = key;
-      filters.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-      renderGrid();
-    });
-    filters.append(button);
-  });
+
+function renderGroups() {
+  for (const { id, projects } of workGroups) {
+    const grid = document.getElementById(id).querySelector('.project-grid');
+    grid.replaceChildren(...projects.map(makeProjectCard));
+  }
 }
-function renderGrid() {
-  grid.replaceChildren();
-  const visible = visibleProjects();
-  const count = document.getElementById('project-count');
-  count.textContent = `${String(visible.length).padStart(2, '0')} / ${projects.length}`;
-  count.setAttribute('aria-label', `${visible.length} / ${projects.length} ${copy[language].countLabel}`);
-  visible.forEach((project, index) => {
-    const card = makeElement('article', 'project-card');
-    card.dataset.project = project.number;
-    card.dataset.category = project.category;
-    card.style.setProperty('--project-color', project.color);
-    const button = makeElement('button', 'project-button');
-    button.type = 'button';
-    button.setAttribute('aria-label', `${localize(project.short)} — ${copy[language].openProject}`);
-    const visual = makeElement('div', 'project-visual');
-    const source = thumbnail(project);
-    if (source) {
-      const img = makeElement('img');
-      img.src = source;
-      img.alt = '';
-      img.loading = index < 2 ? 'eager' : 'lazy';
-      img.decoding = 'async';
-      const artwork = makeElement('div', 'project-artwork');
-      artwork.append(img);
-      visual.append(artwork);
-    } else {
-      const cover = makeElement('div', 'video-cover');
-      cover.append(makeElement('strong', '', 'forestrock.tv'), makeElement('span', 'play-icon', '▷'));
-      visual.append(cover);
-    }
-    visual.setAttribute('aria-hidden', 'true');
-    const info = makeElement('div', 'project-card-info');
-    const title = makeElement('div');
-    title.append(makeElement('h3', '', localize(project.short)), makeElement('p', '', localize(project.type)));
-    const arrow = makeElement('span', 'project-open');
-    arrow.setAttribute('aria-hidden', 'true');
-    arrow.append(makeElement('span', 'arrow-icon'));
-    info.append(title, arrow);
-    button.append(visual, info);
-    button.addEventListener('click', () => openProject(project.number));
-    card.append(button);
-    grid.append(card);
-  });
+
+function makeProjectCard(project) {
+  const card = makeElement('article', 'project-card');
+  card.dataset.project = project.number;
+  card.dataset.category = project.category;
+  card.style.setProperty('--project-color', project.color);
+  const button = makeElement('a', 'project-button');
+  button.href = project.hash;
+  button.setAttribute('aria-label', `${localize(project.short)} — ${copy[language].openProject}`);
+  const visual = makeElement('div', 'project-visual');
+  const source = thumbnail(project);
+  if (source) {
+    const img = makeElement('img');
+    img.src = source;
+    img.alt = '';
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    const artwork = makeElement('div', 'project-artwork');
+    artwork.append(img);
+    visual.append(artwork);
+  } else {
+    const cover = makeElement('div', 'video-cover');
+    cover.append(makeElement('strong', '', 'forestrock.tv'), makeElement('span', 'play-icon', '▷'));
+    visual.append(cover);
+  }
+  visual.setAttribute('aria-hidden', 'true');
+  const info = makeElement('div', 'project-card-info');
+  const title = makeElement('div');
+  title.append(makeElement('h4', '', localize(project.short)), makeElement('p', '', localize(project.type)));
+  const arrow = makeElement('span', 'project-open');
+  arrow.setAttribute('aria-hidden', 'true');
+  arrow.append(makeElement('span', 'arrow-icon'));
+  info.append(title, arrow);
+  button.append(visual, info);
+  card.append(button);
+  return card;
 }
+
 function syncScrollLock() { document.body.classList.toggle('modal-open', projectDialog.open || imageDialog.open); }
-function openProject(number) {
-  const project = projects.find(item => item.number === number);
-  if (!project) return;
+function syncProjectRoute() {
+  const project = casesByHash.get(location.hash);
+  if (project) openProject(project);
+  else if (projectDialog.open) projectDialog.close();
+}
+
+function openProject(project) {
   gallery.querySelectorAll('video').forEach(video => video.pause());
   selectedProject = project;
   projectDialog.style.setProperty('--project-color', project.color);
   document.getElementById('project-label').textContent = localize(project.short);
-  document.getElementById('project-category').textContent = copy[language].categories[project.category];
+  document.getElementById('project-category').textContent = copy[language][project.group.title];
   document.getElementById('project-title').textContent = localize(project.title);
   document.getElementById('project-description').textContent = localize(project.description);
+  const details = projectCaseDetails[project.number][language];
+  document.getElementById('case-role').textContent = details.role;
+  document.getElementById('case-output').textContent = details.output;
   document.getElementById('project-facts').replaceChildren(...project.facts[language].map(fact => makeElement('span', '', fact)));
   const site = document.getElementById('project-site');
   site.hidden = !project.url || project.hideOpenSite === true;
@@ -257,8 +265,6 @@ function openProject(number) {
       gallery.append(button);
     });
   }
-  const pool = visibleProjects().some(item => item.number === number) ? visibleProjects() : projects;
-  document.getElementById('next-project').hidden = pool.length < 2;
   if (!projectDialog.open) projectDialog.showModal();
   projectDialog.scrollTop = 0;
   syncScrollLock();
@@ -268,9 +274,21 @@ function openProject(number) {
 document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => {
   language = button.dataset.lang;
   try { localStorage.setItem('portfolio-language', language); } catch { /* Optional preference only. */ }
+  const url = new URL(location.href);
+  if (url.searchParams.has('lang')) {
+    url.searchParams.set('lang', language);
+    history.replaceState(null, '', url);
+  }
   updateLanguage();
 }));
-document.querySelectorAll('.art-piece').forEach(button => button.addEventListener('click', () => openProject(button.dataset.project)));
+document.querySelectorAll('.art-piece').forEach(button => button.addEventListener('click', () => {
+  location.hash = casesByNumber.get(button.dataset.project).hash;
+}));
+window.addEventListener('hashchange', event => {
+  const previousHash = new URL(event.oldURL).hash;
+  if (!casesByHash.has(previousHash)) returnHash = previousHash;
+  syncProjectRoute();
+});
 function setCatReaction(active) {
   clearTimeout(catReactionTimeout);
   computerScreen.toggleAttribute('data-reacting', active);
@@ -302,10 +320,23 @@ document.getElementById('cat-hint').hidden = false;
 document.getElementById('close-project').addEventListener('click', () => projectDialog.close());
 document.getElementById('close-image').addEventListener('click', () => imageDialog.close());
 document.getElementById('next-project').addEventListener('click', () => {
-  const pool = visibleProjects().some(project => project.number === selectedProject.number) ? visibleProjects() : projects;
-  openProject(pool[(pool.findIndex(project => project.number === selectedProject.number) + 1) % pool.length].number);
+  const pool = selectedProject.group.projects;
+  const next = pool[(pool.indexOf(selectedProject) + 1) % pool.length];
+  history.replaceState(null, '', next.hash);
+  openProject(next);
 });
-projectDialog.addEventListener('close', () => { gallery.querySelectorAll('video').forEach(video => video.pause()); syncScrollLock(); });
+projectDialog.addEventListener('close', () => {
+  gallery.querySelectorAll('video').forEach(video => video.pause());
+  if (casesByHash.has(location.hash)) {
+    const group = selectedProject.group.id;
+    history.replaceState(null, '', returnHash || `#${group}`);
+    if (!returnHash && !document.activeElement.closest('.art-piece, .project-button')) {
+      document.getElementById(group).scrollIntoView();
+    }
+  }
+  returnHash = '';
+  syncScrollLock();
+});
 imageDialog.addEventListener('close', () => { fullImage.removeAttribute('src'); syncScrollLock(); });
 [projectDialog, imageDialog].forEach(dialog => {
   // Only close for a real backdrop click, not whitespace inside the dialog.
@@ -315,3 +346,4 @@ imageDialog.addEventListener('close', () => { fullImage.removeAttribute('src'); 
   });
 });
 updateLanguage();
+syncProjectRoute();

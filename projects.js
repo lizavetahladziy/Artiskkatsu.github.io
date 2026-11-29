@@ -238,7 +238,7 @@ const projectData = [
         number: '10',
         category: 'editorial',
         short: { pl: 'Forestrock IG', en: 'Forestrock IG' },
-        title: { pl: 'Karty na Instagram dla Forestrock', en: 'Instagram cards for Forestrock' },
+        title: { pl: 'Karuzela na Instagramie dla Forestrock', en: 'Instagram carousel for Forestrock' },
         type: { pl: 'Social media', en: 'Social media' },
         label: { pl: 'Forestrock Instagram', en: 'Forestrock Instagram' },
         description: {
@@ -334,3 +334,55 @@ const projectData = [
         }
       }
     ];
+
+// Credit and deliverables shown before each project gallery.
+const projectCaseDetails = {
+  '10': {
+    pl: { role: "Zaprojektowałam układy kart, wykorzystując mocną typografię i kontrastowe akcenty do wyróżnienia głównej myśli każdego slajdu.", output: "Siedem kart karuzeli na Instagramie o trendach w digitalu." },
+    en: { role: "I designed the carousel layouts, using bold type and high-contrast accents to highlight the main idea on each slide.", output: "Seven Instagram carousel slides about trends in digital media." }
+  },
+  '11': {
+    pl: { role: "Opracowałam znak, typografię i kolorystykę archiwum pamięci. Motywy etykiet i oznaczeń przeniosłam na materiały drukowane i cyfrowe.", output: "Logo, paleta, zestaw archiwizacyjny, plakaty i widok archiwum." },
+    en: { role: "I built the identity around archive labels and markings, then carried the typography and color system across print and digital.", output: "Logo, color palette, archive kit, posters and a digital archive screen." }
+  },
+  '12': {
+    pl: { role: "Zaprojektowałam slajdy, które prowadzą od wizji nośnika reklamowego przez jego zastosowanie po plan wdrożenia.", output: "Prezentacja koncepcji nośnika reklamowego 360°." },
+    en: { role: "I designed the slides to take the audience from the display concept to its retail application and launch plan.", output: "Presentation for a 360° advertising display concept." }
+  },
+  '13': {
+    pl: { role: "Zaprojektowałam układ strony, w którym sezonowe bukiety są widoczne od razu, a kompozycje na zamówienie mają osobne miejsce.", output: "Koncepcja strony studia, katalog bukietów i sekcje redakcyjne." },
+    en: { role: "I designed the page around the seasonal bouquet collection and gave custom arrangements a clear place of their own.", output: "Website concept with a bouquet catalog, custom arrangements and editorial sections." }
+  },
+  '06': {
+    pl: { role: "Zaprojektowałam układ opakowań i kart produktowych. Ilustracje i typografia łączą warianty w jedną serię.", output: "Makiety opakowań i karty produktowe." },
+    en: { role: "I designed the packaging and product-card layouts. Illustration and typography tie the different varieties together.", output: "Packaging mockups and product cards." }
+  },
+  '08': {
+    pl: { role: "Opracowałam znaki i logotypy oraz sprawdziłam wybrane warianty w prostych zastosowaniach.", output: "Zestaw znaków i makiet." },
+    en: { role: "I developed wordmarks and symbols and placed selected designs in simple applications.", output: "Logo collection and application mockups." }
+  },
+  '07': {
+    pl: { role: "Opracowałam siatkę rozkładówki i za pomocą kolumn oraz podpisów uporządkowałam tekst i zdjęcia.", output: "Projekt rozkładówki magazynu." },
+    en: { role: "I used a column grid and captions to give text and photography a clear reading order.", output: "Magazine spread layout." }
+  },
+  '04': {
+    pl: { role: "Zaprojektowałam stronę wokół procesu adopcji, od poznania kotów po zasady i kolejne kroki.", output: "Strona główna, profile kotów i sekcja o adopcji." },
+    en: { role: "I structured the page around adoption, from meeting the cats to reading the guidelines and finding the next step.", output: "Landing page with cat profiles, adoption steps and care information." }
+  },
+  '02': {
+    pl: { role: "Zaprojektowałam sekcje strony produktu oraz ekran logowania. Przykładowa odpowiedź pokazuje, jak agent odwołuje się do źródeł.", output: "Sekcje strony produktu, widok demonstracyjny i ekran logowania." },
+    en: { role: "I designed sections of the product page and the sign-in screen. A sample answer shows how the agent cites its sources.", output: "Product page sections, a demo screen and a sign-in screen." }
+  },
+  '01': {
+    pl: { role: "Uporządkowałam informacje zakupowe i wyróżniłam przejście do finalizacji zamówienia.", output: "Widok zakupowy sklepu w wersji desktopowej." },
+    en: { role: "I organized the purchase information and made the next step toward checkout easy to find.", output: "Desktop purchase page." }
+  },
+  '09': {
+    pl: { role: "Zmontowałam krótki materiał wideo dla forestrock.tv.", output: "Gotowy montaż wideo." },
+    en: { role: "I edited a short video for forestrock.tv.", output: "Finished short video." }
+  },
+  '03': {
+    pl: { role: "Zaprojektowałam zestaw powtarzalnych układów, żeby różne typy postów zachowały wspólny styl.", output: "Szablony karuzel, cytatów i okładek." },
+    en: { role: "I designed reusable layouts so different types of posts could share a consistent visual style.", output: "Templates for carousels, quote cards and covers." }
+  }
+};
