@@ -137,19 +137,7 @@ em {
 }
 
 .brand {
-  display:flex;
-  align-items:center;
-  gap:10px;
-  margin-right:auto
-}
-
-.brand-mark {
-  flex:none;
-  width:40px;
-  height:40px
-}
-
-.brand-name {
+  margin-right:auto;
   font-family:'DM Sans','Segoe UI',sans-serif;
   font-size:clamp(20px,1.58vw,24px);
   font-weight:600;
@@ -1381,15 +1369,6 @@ dialog::backdrop {
     gap:10px 15px;
     flex-wrap:wrap;
     padding-block:18px
-  }
-
-  .brand {
-    gap:7px
-  }
-
-  .brand-mark {
-    width:33px;
-    height:33px
   }
 
   .navigation {
