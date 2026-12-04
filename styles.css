@@ -281,50 +281,111 @@ h1 em {
   color:var(--purple)
 }
 
-.arrow-icon {
+.action-icon {
+  --icon-line:max(1.3px,.07em);
   position:relative;
   display:inline-block;
   flex:none;
   width:1em;
-  height:1em;
-  transform:rotate(var(--arrow-angle,0deg))
+  height:1em
 }
 
-.arrow-icon::before,.arrow-icon::after {
+.action-icon::before,.action-icon::after {
   position:absolute;
-  border-top:max(1.5px,.08em) solid currentColor;
   content:''
 }
 
-.arrow-icon::before {
+.action-icon--grid::before {
+  top:14%;
+  left:14%;
+  width:28%;
+  height:28%;
+  border-radius:1px;
+  background:currentColor;
+  box-shadow:.44em 0 currentColor,0 .44em currentColor,.44em .44em currentColor
+}
+
+.action-icon--document::before {
+  inset:5% 16%;
+  border:var(--icon-line) solid currentColor;
+  border-radius:.11em
+}
+
+.action-icon--document::after {
+  top:35%;
+  left:32%;
+  width:36%;
+  height:var(--icon-line);
+  border-radius:2px;
+  background:currentColor;
+  box-shadow:0 .2em currentColor
+}
+
+.action-icon--plus::before,.action-icon--plus::after {
   top:50%;
-  left:50%;
-  width:100%;
-  transform:translate(-50%,-50%) rotate(-45deg)
+  left:15%;
+  width:70%;
+  height:var(--icon-line);
+  border-radius:2px;
+  background:currentColor;
+  transform:translateY(-50%)
 }
 
-.arrow-icon::after {
-  top:13%;
-  right:13%;
-  width:47%;
-  height:47%;
-  box-sizing:border-box;
-  border-right:max(1.5px,.08em) solid currentColor
+.action-icon--plus::after {
+  transform:translateY(-50%) rotate(90deg)
 }
 
-.arrow-icon--up {
-  --arrow-angle:-45deg
+.action-icon--mail::before {
+  inset:18% 5%;
+  border:var(--icon-line) solid currentColor;
+  border-radius:.1em
 }
 
-.arrow-icon--down {
-  --arrow-angle:135deg
+.action-icon--mail::after {
+  top:15%;
+  left:30%;
+  width:40%;
+  aspect-ratio:1;
+  border:solid currentColor;
+  border-width:0 var(--icon-line) var(--icon-line) 0;
+  transform:rotate(45deg)
 }
 
-.arrow-icon--right {
-  --arrow-angle:45deg
+.action-icon--globe::before,.action-icon--globe::after {
+  inset:6%;
+  border:var(--icon-line) solid currentColor;
+  border-radius:50%
 }
 
-.circle-arrow {
+.action-icon--globe::before {
+  background:linear-gradient(currentColor 0 0) center / 100% var(--icon-line) no-repeat
+}
+
+.action-icon--globe::after {
+  inset:6% 33%
+}
+
+.action-icon--zoom::before {
+  top:5%;
+  left:5%;
+  width:60%;
+  height:60%;
+  border:var(--icon-line) solid currentColor;
+  border-radius:50%
+}
+
+.action-icon--zoom::after {
+  top:59%;
+  left:59%;
+  width:39%;
+  height:var(--icon-line);
+  border-radius:2px;
+  background:currentColor;
+  transform:rotate(45deg);
+  transform-origin:left center
+}
+
+.hero-projects-icon {
   width:40px;
   height:40px;
   display:grid;
@@ -332,12 +393,11 @@ h1 em {
   border:1px solid var(--ink);
   border-radius:50%;
   font-size:20px;
-  transition:background .2s,transform .2s
+  transition:background .2s
 }
 
-.hero-cta:hover .circle-arrow {
-  background:var(--lime);
-  transform:translateY(3px)
+.hero-cta:is(:hover,:focus-visible) .hero-projects-icon {
+  background:var(--lime)
 }
 
 .hero-art {
@@ -433,7 +493,7 @@ h1 em {
 
 .work-index-link {
   display:grid;
-  grid-template-columns:minmax(0,1fr) auto;
+  grid-template-columns:minmax(0,1fr);
   grid-template-rows:auto 1fr;
   align-items:start;
   min-width:0;
@@ -468,7 +528,7 @@ h1 em {
 .work-index-body {
   display:grid;
   gap:5px;
-  padding:15px 0 17px 16px;
+  padding:15px 16px 17px;
   line-height:1.34
 }
 
@@ -481,11 +541,6 @@ h1 em {
 .work-index-body>span {
   color:#635f57;
   font-size:1rem
-}
-
-.work-index-link>.arrow-icon {
-  margin:17px 14px 0 8px;
-  color:var(--purple)
 }
 
 .work-group {
@@ -850,11 +905,6 @@ h1 em {
   margin-top:13px;
   text-align:center;
   color:#514b5c
-}
-
-.cat-hint [aria-hidden] {
-  margin-right:.12em;
-  color:var(--purple)
 }
 
 .cat-announcement {
@@ -1481,7 +1531,7 @@ dialog::backdrop {
   }
 
   .work-index-link {
-    grid-template-columns:clamp(76px,22vw,116px) minmax(0,1fr) auto;
+    grid-template-columns:clamp(76px,22vw,116px) minmax(0,1fr);
     grid-template-rows:1fr;
     min-height:86px;
     align-items:center
@@ -1497,11 +1547,7 @@ dialog::backdrop {
   }
 
   .work-index-body {
-    padding:8px 0 9px 11px
-  }
-
-  .work-index-link>.arrow-icon {
-    margin:0 10px 0 6px
+    padding:8px 11px 9px
   }
 
   .case-details {

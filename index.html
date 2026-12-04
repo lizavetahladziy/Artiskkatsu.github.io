@@ -7,9 +7,9 @@
   <meta name="description" content="Lizaveta Hladziy — projektantka graficzna i digitalowa. Identyfikacja wizualna, UX/UI, grafika do mediów społecznościowych i montaż wideo.">
   <title>Lizaveta Hladziy — Graphic &amp; Digital Designer</title>
   <link rel="icon" href="favicon.svg?v=pink-daisy" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=hero-clean">
+  <link rel="stylesheet" href="styles.css?v=action-icons">
   <script src="projects.js?v=portfolio-sections" defer></script>
-  <script src="app.js?v=hero-clean" defer></script>
+  <script src="app.js?v=action-icons" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#work" data-i18n="skip">Przejdź do projektów</a>
@@ -31,11 +31,11 @@
           <p class="hero-description" data-i18n="heroText">Projektuję identyfikacje wizualne, strony i materiały do mediów społecznościowych. Montuję też krótkie filmy.</p>
           <p class="availability" data-i18n="availability">Polska · Pełny etat · Zdalnie lub hybrydowo</p>
           <div class="hero-actions">
-            <a class="text-link hero-cta" href="#work"><span data-i18n="viewWork">Zobacz projekty</span><span class="circle-arrow" aria-hidden="true"><span class="arrow-icon arrow-icon--down" aria-hidden="true"></span></span></a>
-            <a class="hero-cv" href="cv.pdf?v=2f1adcb2" target="_blank" rel="noopener"><span data-i18n="viewCv">Zobacz CV</span><span class="arrow-icon" aria-hidden="true"></span></a>
+            <a class="text-link hero-cta" href="#work"><span data-i18n="viewWork">Zobacz projekty</span><span class="hero-projects-icon" aria-hidden="true"><span class="action-icon action-icon--grid" aria-hidden="true"></span></span></a>
+            <a class="hero-cv" href="cv.pdf?v=2f1adcb2" target="_blank" rel="noopener"><span data-i18n="viewCv">Zobacz CV</span><span class="action-icon action-icon--document" aria-hidden="true"></span></a>
           </div>
         </div>
-        <div class="hero-art" aria-label="Selected work / Wybrane prace"><span class="art-orbit" aria-hidden="true"></span><button class="art-piece art-piece-back" data-project="04" type="button" aria-label="Purr Home — otwórz projekt"><img src="assets/updated-projects/purr-home-hero.jpg" width="1280" height="702" alt="Purr Home — web design" fetchpriority="high"><span>PURR HOME</span></button><button class="art-piece art-piece-front" data-project="11" type="button" aria-label="Missing Objects — otwórz projekt"><img src="assets/missing-objects/cover-preview.webp" width="1600" height="688" alt="Missing Objects — visual identity" fetchpriority="high"><span>MISSING OBJECTS <span class="arrow-icon" aria-hidden="true"></span></span></button><span class="design-sticker" aria-hidden="true" data-i18n="projectPreviews">Podgląd prac</span></div>
+        <div class="hero-art" aria-label="Selected work / Wybrane prace"><span class="art-orbit" aria-hidden="true"></span><button class="art-piece art-piece-back" data-project="04" type="button" aria-label="Purr Home — otwórz projekt"><img src="assets/updated-projects/purr-home-hero.jpg" width="1280" height="702" alt="Purr Home — web design" fetchpriority="high"><span>PURR HOME <span class="action-icon action-icon--plus" aria-hidden="true"></span></span></button><button class="art-piece art-piece-front" data-project="11" type="button" aria-label="Missing Objects — otwórz projekt"><img src="assets/missing-objects/cover-preview.webp" width="1600" height="688" alt="Missing Objects — visual identity" fetchpriority="high"><span>MISSING OBJECTS <span class="action-icon action-icon--plus" aria-hidden="true"></span></span></button><span class="design-sticker" aria-hidden="true" data-i18n="projectPreviews">Podgląd prac</span></div>
       </div>
     </section>
     <section class="work-section wrap" id="work" aria-labelledby="work-title">
@@ -44,17 +44,14 @@
         <a class="work-index-link work-index-brand" href="#graphic-brand-design" aria-labelledby="index-brand">
           <img src="assets/missing-objects/cover-preview.webp" alt="" loading="lazy" decoding="async">
           <span class="work-index-body"><strong id="index-brand" data-i18n="brandWork">Grafika i identyfikacja wizualna</strong><span data-i18n="brandSummary">Logo, typografia, opakowania i publikacje</span></span>
-          <span class="arrow-icon arrow-icon--down" aria-hidden="true"></span>
         </a>
         <a class="work-index-link work-index-web" href="#ui-ux-web-design" aria-labelledby="index-web">
           <img src="assets/flore/cover.webp" alt="" loading="lazy" decoding="async">
           <span class="work-index-body"><strong id="index-web" data-i18n="webWork">UI/UX i projektowanie stron</strong><span data-i18n="webSummary">Strony, e-commerce i interfejsy</span></span>
-          <span class="arrow-icon arrow-icon--down" aria-hidden="true"></span>
         </a>
         <a class="work-index-link work-index-marketing" href="#marketing-content-design" aria-labelledby="index-marketing">
           <img src="assets/previews/forestrock-instagram-01.webp" alt="" loading="lazy" decoding="async">
           <span class="work-index-body"><strong id="index-marketing" data-i18n="marketingWork">Grafika marketingowa i content</strong><span data-i18n="marketingSummary">Social media, prezentacje i montaż wideo</span></span>
-          <span class="arrow-icon arrow-icon--down" aria-hidden="true"></span>
         </a>
       </nav>
       <noscript><p>Włącz JavaScript, aby przeglądać wszystkie projekty. / Enable JavaScript to explore all projects.</p><p><a href="assets/missing-objects/cover.webp">Missing Objects</a> · <a href="assets/updated-projects/purr-home-hero.jpg">Purr Home</a> · <a href="cv.pdf?v=2f1adcb2">CV</a></p></noscript>
@@ -88,7 +85,7 @@
             </span>
             <span class="computer-stand" aria-hidden="true"></span>
           </button>
-          <p class="cat-hint" id="cat-hint" hidden><span aria-hidden="true">↳</span> <span id="cat-hint-copy">Stuknij, by zmienić pozę Mei Mei.</span></p>
+          <p class="cat-hint" id="cat-hint" hidden><span id="cat-hint-copy">Stuknij, by zmienić pozę Mei Mei.</span></p>
           <p class="cat-announcement" id="cat-announcement" role="status"></p>
         </div>
       </div>
@@ -96,12 +93,12 @@
         <p class="about-lead" data-i18n="aboutLead">Lubię, kiedy rzeczy dobrze wyglądają. Jeszcze bardziej — kiedy mają sens.</p>
         <p data-i18n="aboutText">Mam doświadczenie w projektowaniu dla marek sportowych oraz w tworzeniu materiałów promocyjnych i montażu wideo dla ForestRock. Studiuję grafikę na Polsko-Japońskiej Akademii Technik Komputerowych.</p>
         <div class="toolkit"><span class="eyebrow" data-i18n="toolkit">Mój warsztat</span><p>Figma · Adobe Photoshop · Adobe Illustrator · Adobe InDesign · Adobe Premiere Pro · After Effects · CapCut</p></div>
-        <a class="text-link" href="cv.pdf?v=2f1adcb2" target="_blank" rel="noopener"><span data-i18n="viewCv">Zobacz CV</span><span class="arrow-icon" aria-hidden="true"></span></a>
+        <a class="text-link" href="cv.pdf?v=2f1adcb2" target="_blank" rel="noopener"><span data-i18n="viewCv">Zobacz CV</span><span class="action-icon action-icon--document" aria-hidden="true"></span></a>
       </div>
     </div></section>
-    <section class="contact-section wrap" id="contact" aria-labelledby="contact-title"><span class="eyebrow" data-i18n="contactEyebrow">Kontakt</span><h2 id="contact-title"><span data-i18n="contactTitle">Zróbmy coś</span><br><em data-i18n="contactItalic">dobrego.</em></h2><div class="contact-bottom"><p data-i18n="contactText">Masz pomysł, pytanie albo po prostu chcesz się przywitać? Napisz do mnie.</p><a class="email-link" href="mailto:lizavetahladziy@gmail.com"><span class="email-address">lizavetahladziy@gmail.com</span><span class="arrow-icon" aria-hidden="true"></span></a></div></section>
+    <section class="contact-section wrap" id="contact" aria-labelledby="contact-title"><span class="eyebrow" data-i18n="contactEyebrow">Kontakt</span><h2 id="contact-title"><span data-i18n="contactTitle">Zróbmy coś</span><br><em data-i18n="contactItalic">dobrego.</em></h2><div class="contact-bottom"><p data-i18n="contactText">Masz pomysł, pytanie albo po prostu chcesz się przywitać? Napisz do mnie.</p><a class="email-link" href="mailto:lizavetahladziy@gmail.com"><span class="email-address">lizavetahladziy@gmail.com</span><span class="action-icon action-icon--mail" aria-hidden="true"></span></a></div></section>
   </main>
-  <footer class="footer wrap"><span>© 2026 Lizaveta Hladziy</span><div><a href="cv.pdf?v=2f1adcb2" target="_blank" rel="noopener">CV<span class="arrow-icon" aria-hidden="true"></span></a><a href="https://www.linkedin.com/in/lizaveta-hladziy-44b348405/" target="_blank" rel="noopener">LinkedIn<span class="arrow-icon" aria-hidden="true"></span></a><a href="#top"><span data-i18n="backTop">Do góry</span><span class="arrow-icon arrow-icon--up" aria-hidden="true"></span></a></div><span data-i18n="footerNote">Z pomysłem. I charakterem.</span></footer>
+  <footer class="footer wrap"><span>© 2026 Lizaveta Hladziy</span><div><a href="cv.pdf?v=2f1adcb2" target="_blank" rel="noopener">CV<span class="action-icon action-icon--document" aria-hidden="true"></span></a><a href="https://www.linkedin.com/in/lizaveta-hladziy-44b348405/" target="_blank" rel="noopener">LinkedIn</a><a href="#top"><span data-i18n="backTop">Do góry</span></a></div><span data-i18n="footerNote">Z pomysłem. I charakterem.</span></footer>
   <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-title">
     <div class="dialog-toolbar"><span id="project-label"></span><button class="close-button" type="button" id="close-project"><span data-i18n="close">Zamknij</span> <span aria-hidden="true">×</span></button></div>
     <div class="project-intro">
@@ -112,10 +109,10 @@
         <div><dt data-i18n="caseRole">Mój wkład</dt><dd id="case-role"></dd></div>
         <div><dt data-i18n="caseOutput">Materiały</dt><dd id="case-output"></dd></div>
       </dl>
-      <a class="text-link" id="project-site" href="#" target="_blank" rel="noopener" hidden><span data-i18n="openSite">Otwórz stronę</span><span class="arrow-icon" aria-hidden="true"></span></a>
+      <a class="text-link" id="project-site" href="#" target="_blank" rel="noopener" hidden><span data-i18n="openSite">Otwórz stronę</span><span class="action-icon action-icon--globe" aria-hidden="true"></span></a>
     </div>
     <div class="project-gallery" id="project-gallery"></div>
-    <div class="dialog-bottom"><div class="project-facts" id="project-facts"></div><button type="button" class="text-link" id="next-project"><span data-i18n="next">Następny projekt</span><span class="arrow-icon arrow-icon--right" aria-hidden="true"></span></button></div>
+    <div class="dialog-bottom"><div class="project-facts" id="project-facts"></div><button type="button" class="text-link" id="next-project"><span data-i18n="next">Następny projekt</span></button></div>
   </dialog>
   <dialog class="image-dialog" id="image-dialog" aria-label="Podgląd obrazu"><button type="button" class="close-button" id="close-image"><span data-i18n="close">Zamknij</span> <span aria-hidden="true">×</span></button><img id="full-image" alt=""></dialog>
 </body>

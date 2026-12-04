@@ -180,10 +180,10 @@ function makeProjectCard(project) {
   const info = makeElement('div', 'project-card-info');
   const title = makeElement('div');
   title.append(makeElement('h4', '', localize(project.short)), makeElement('p', '', localize(project.type)));
-  const arrow = makeElement('span', 'project-open');
-  arrow.setAttribute('aria-hidden', 'true');
-  arrow.append(makeElement('span', 'arrow-icon'));
-  info.append(title, arrow);
+  const openIcon = makeElement('span', 'project-open');
+  openIcon.setAttribute('aria-hidden', 'true');
+  openIcon.append(makeElement('span', 'action-icon action-icon--plus'));
+  info.append(title, openIcon);
   button.append(visual, info);
   card.append(button);
   return card;
@@ -255,9 +255,9 @@ function openProject(project) {
       }
       if (description) summary.append(makeElement('span', '', description));
       const zoom = makeElement('span', 'gallery-zoom', copy[language].zoom);
-      const zoomArrow = makeElement('span', 'arrow-icon');
-      zoomArrow.setAttribute('aria-hidden', 'true');
-      zoom.append(zoomArrow);
+      const zoomIcon = makeElement('span', 'action-icon action-icon--zoom');
+      zoomIcon.setAttribute('aria-hidden', 'true');
+      zoom.append(zoomIcon);
       caption.append(summary, zoom);
       button.append(frame, caption);
       gallery.append(button);
