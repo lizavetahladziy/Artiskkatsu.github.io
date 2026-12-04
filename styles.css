@@ -258,8 +258,42 @@ h1 em {
   display:flex;
   align-items:center;
   flex-wrap:wrap;
-  gap:4px 26px;
-  margin-top:14px
+  gap:12px;
+  margin-top:24px
+}
+
+.cta-button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:48px;
+  max-width:100%;
+  padding:10px clamp(16px,2vw,24px);
+  border:1px solid var(--muted);
+  border-radius:999px;
+  font-size:var(--type-base);
+  font-weight:500;
+  line-height:1.25;
+  text-align:center;
+  transition:background-color .2s,border-color .2s,color .2s
+}
+
+.cta-button:is(:hover,:focus-visible) {
+  background:#6143b910;
+  border-color:var(--purple);
+  color:var(--purple)
+}
+
+.cta-button--primary {
+  background:var(--ink);
+  border-color:var(--ink);
+  color:var(--paper)
+}
+
+.cta-button--primary:is(:hover,:focus-visible) {
+  background:var(--purple);
+  border-color:var(--purple);
+  color:var(--paper)
 }
 
 .hero-art {
@@ -752,31 +786,52 @@ h1 em {
   white-space:nowrap
 }
 
-.about-copy>.about-lead {
-  font-size:clamp(var(--type-lead),2.1vw,31px);
-  letter-spacing:-.03em;
-  line-height:1.4;
-  margin-bottom:25px
+.about-copy {
+  max-width:34rem;
+  padding-top:clamp(16px,4vw,48px)
 }
 
-.about-copy>p {
-  line-height:1.85;
-  color:#615c6c;
-  max-width:500px
+.about-lead {
+  max-width:24ch;
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(1.75rem,2.65vw,2.5rem);
+  line-height:1.16;
+  letter-spacing:-.035em;
+  text-wrap:balance
 }
 
-.about-copy>.about-lead {
-  color:var(--ink)
+.about-lead + p {
+  max-width:49ch;
+  margin-top:20px;
+  line-height:1.65;
+  color:#615c6c
 }
 
 .toolkit {
-  margin:28px 0 20px
+  margin-top:26px;
+  padding-top:20px;
+  border-top:1px solid #24231f32
 }
 
-.toolkit p {
-  line-height:2;
-  margin-top:10px;
+.toolkit h3 {
+  font-size:.875rem;
+  font-weight:600
+}
+
+.toolkit ul {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:7px 16px;
+  margin:12px 0 0;
+  padding:0;
+  list-style:none;
+  font-size:clamp(1rem,1.3vw,1.125rem);
+  line-height:1.35;
   color:#615c6c
+}
+
+.about-copy>.cta-button {
+  margin-top:24px
 }
 
 .contact-section {
@@ -1295,8 +1350,8 @@ dialog::backdrop {
     margin-top:25px
   }
 
-  .about-copy>.about-lead {
-    font-size:25px
+  .about-copy {
+    padding-top:0
   }
 
   .contact-section {
