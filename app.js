@@ -173,17 +173,14 @@ function makeProjectCard(project) {
     visual.append(artwork);
   } else {
     const cover = makeElement('div', 'video-cover');
-    cover.append(makeElement('strong', '', 'forestrock.tv'), makeElement('span', 'play-icon', '▷'));
+    cover.append(makeElement('strong', '', 'forestrock.tv'));
     visual.append(cover);
   }
   visual.setAttribute('aria-hidden', 'true');
   const info = makeElement('div', 'project-card-info');
   const title = makeElement('div');
   title.append(makeElement('h4', '', localize(project.short)), makeElement('p', '', localize(project.type)));
-  const openIcon = makeElement('span', 'project-open');
-  openIcon.setAttribute('aria-hidden', 'true');
-  openIcon.append(makeElement('span', 'action-icon action-icon--plus'));
-  info.append(title, openIcon);
+  info.append(title);
   button.append(visual, info);
   card.append(button);
   return card;
@@ -255,9 +252,6 @@ function openProject(project) {
       }
       if (description) summary.append(makeElement('span', '', description));
       const zoom = makeElement('span', 'gallery-zoom', copy[language].zoom);
-      const zoomIcon = makeElement('span', 'action-icon action-icon--zoom');
-      zoomIcon.setAttribute('aria-hidden', 'true');
-      zoom.append(zoomIcon);
       caption.append(summary, zoom);
       button.append(frame, caption);
       gallery.append(button);
