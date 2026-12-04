@@ -138,8 +138,7 @@ const projectData = [
           { src: 'assets/updated-projects/purr-home-adoption-stories.jpg', width: 1280, height: 713 },
           { src: 'assets/updated-projects/purr-home-menu.jpg', width: 1280, height: 810 },
           { src: 'assets/updated-projects/purr-home-rules.jpg', width: 1280, height: 776 },
-          { src: 'assets/updated-projects/purr-home-mission.jpg', width: 1280, height: 657 },
-          { src: 'assets/updated-projects/purr-home-booking.jpg', width: 1280, height: 759 }
+          { src: 'assets/updated-projects/purr-home-mission.jpg', width: 1280, height: 657 }
         ],
         galleryAlt: {
           pl: [
@@ -149,8 +148,7 @@ const projectData = [
             'Historie kotów, które znalazły dom.',
             'Menu kawiarni Purr Home.',
             'Sześć zasad przed spotkaniem z kotem.',
-            'Misja i partnerzy schroniska Purr Home.',
-            'Formularz rezerwacji wizyty i informacje o dojeździe.'
+            'Misja i partnerzy schroniska Purr Home.'
           ],
           en: [
             'Purr Home homepage with a black-and-white cat.',
@@ -159,8 +157,7 @@ const projectData = [
             'Stories of cats who found a home.',
             'Purr Home cafe menu.',
             'Six rules before meeting a cat.',
-            'Purr Home shelter mission and partners.',
-            'Visit booking form and directions.'
+            'Purr Home shelter mission and partners.'
           ]
         }
       },
